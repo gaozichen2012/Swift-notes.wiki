@@ -1,1 +1,1 @@
-Footer
+[NEXT-Swift notes](https://github.com/gaozichen2012/Swift-notes/wiki/Swift-notes)
