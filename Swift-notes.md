@@ -11,17 +11,6 @@ https://swift.org/documentation/#the-swift-programming-language
 ## Swift编程语言文档（中文，官方中文参考文档）
 https://github.com/SwiftGGTeam/the-swift-programming-language-in-chinese
 
-## SwiftUI官方开发教程（英文原版）
-https://developer.apple.com/tutorials/swiftui/creating-and-combining-views
-## SwiftUI官方开发教程（中文）
-https://github.com/WillieWangWei/SwiftUI-Tutorials
-## 哔哩视频1：用SwiftUI构建完整应用
-https://www.bilibili.com/video/av64681507/
-## 哔哩视频2：从零开发苹果手机App
-https://www.bilibili.com/video/av61957676/
-## 博客1：SwiftUI 的一些初步探索 (一)
-https://onevcat.com/2019/06/swift-ui-firstlook/
-
 # 常用术语及词汇含义
 | 术语及词汇 | 描述 |
 |---|---|
