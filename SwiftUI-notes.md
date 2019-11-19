@@ -3,6 +3,18 @@
 * SwiftUI在Xcode11中可以使用图形化界面拖拽，并实时在代码中更改
 * SwiftUI支持所有苹果设备ios/pados/watch os
 
+# 相关资源
+## SwiftUI官方开发教程（英文原版）
+https://developer.apple.com/tutorials/swiftui/creating-and-combining-views
+## SwiftUI官方开发教程（中文）
+https://github.com/WillieWangWei/SwiftUI-Tutorials
+## 哔哩视频1：用SwiftUI构建完整应用
+https://www.bilibili.com/video/av64681507/
+## 哔哩视频2：从零开发苹果手机App
+https://www.bilibili.com/video/av61957676/
+## 博客1：SwiftUI 的一些初步探索 (一)
+https://onevcat.com/2019/06/swift-ui-firstlook/
+
 # Stack
 * 堆叠视图（Stack View）：使用 Stack 来组合和嵌入多个视图，让它们以水平、垂直或从后到前的顺序组合在一起。堆叠视图一个简化的介面元件，提供了不论是以栏或者以列为布局方式的集合视图。可以在另一个堆叠视图来嵌入一个堆叠视图
 * VStack：堆栈垂直排列 
