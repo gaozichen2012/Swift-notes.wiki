@@ -17,8 +17,19 @@ https://www.bilibili.com/video/av61957676/
 ## 博客1：SwiftUI 的一些初步探索 (一)
 https://onevcat.com/2019/06/swift-ui-firstlook/
 
-# View protocol（View协议）
-https://developer.apple.com/documentation/swiftui/view
+# Views and Controls（视图和控件）
+视图`Views `用于显示自定义的内容`content`，控件`Controls`负责处理用户交互。
+视图`Views`包含文本`text`，图像`images`，形状`shapes`，自定义工程图`custom drawings`等。
+
+## 视图和控件实现
+* 控制视图的大小，位置和外观属性。
+* 响应点击，手势和其他用户交互。
+* 支持拖放操作。
+* 自定义动画和过渡。
+* 设置样式首选项和其他环境数据。
+
+# 明天来研究视图和控件等基础概念
+https://developer.apple.com/documentation/swiftui/views_and_controls
 
 # Stack
 * 堆叠视图（Stack View）：使用 Stack 来组合和嵌入多个视图，让它们以水平、垂直或从后到前的顺序组合在一起。堆叠视图一个简化的介面元件，提供了不论是以栏或者以列为布局方式的集合视图。可以在另一个堆叠视图来嵌入一个堆叠视图
