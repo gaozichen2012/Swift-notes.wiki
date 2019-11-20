@@ -10,7 +10,8 @@ https://help.apple.com/xcode/mac/current/#/devc8c2a6be1
 https://swift.org/documentation/#the-swift-programming-language
 ## Swift编程语言文档（中文，官方中文参考文档）
 https://github.com/SwiftGGTeam/the-swift-programming-language-in-chinese
-
+## Swift教程（不了解Swift语法概念可查阅此文档）
+https://swiftgg.gitbook.io/swift/swift-jiao-cheng
 # 常用术语及词汇含义
 | 术语及词汇 | 描述 |
 |---|---|
@@ -416,6 +417,7 @@ returnFifteen()
 ## 闭包（使用方法未了解清楚，待了解）
 * 函数实际上是一种特殊的闭包
 * 有很多种创建更简洁的闭包的方法。如果一个闭包的类型已知，就可以忽略参数，返回值，甚至两个都忽略。
+* 涉及到函数作为参数的那些方法时,使用闭包很有用
 使用 {} 来创建一个匿名闭包。使用 in 将参数和返回值类型的声明与闭包函数体进行分离。
 ```
 numbers.map({
@@ -424,6 +426,8 @@ numbers.map({
     return result
 })
 ```
+闭包概念研究：https://swiftgg.gitbook.io/swift/swift-jiao-cheng/07_closures
+
 ## 对象和类（class未了解清楚，待了解）
 123
 
