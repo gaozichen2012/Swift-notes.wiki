@@ -424,8 +424,8 @@ numbers.map({
     return result
 })
 ```
-## 对象和类
-
+## 对象和类（class未了解清楚，待了解）
+123
 
 
 # Playground工具介绍
